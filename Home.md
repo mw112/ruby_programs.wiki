@@ -1,3 +1,8 @@
 # Notes to include Ruby, Vim, Terminal, Git, etc
 
-Welcome to the ruby_programs wiki!
+This is a set of notes that will start me off as a
+programmer.
+
+* [[Vim]]
+* [[Git]]
+* [[Tmux]]
