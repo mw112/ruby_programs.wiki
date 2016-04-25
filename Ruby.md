@@ -1,3 +1,4 @@
+
 # Notes from <a href="http://courses.rubylearning.org/catalog" target="_blank">Rubylearning</a> course
 
 ## Method
@@ -7,5 +8,6 @@
 * <a href= "http://ruby-doc.org/core-1.9.3/Kernel.html#method-i-sprintf" target="_blank">sprintf</a>
 * <a href= "http://ruby-doc.org/core-2.0.0/String.html#method-i-25" target="_blank>% (not modulus)</a>
 
+***
 ## Class
 * <a href="http://ruby-doc.org/core-2.0.0/Numeric.html" target="_blank">Numeric</a>
