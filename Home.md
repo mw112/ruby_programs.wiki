@@ -7,3 +7,4 @@ programmer.
 * [[Git]]
 * [[Tmux]]
 * [[Ruby]]
+* [[Terminal]]
