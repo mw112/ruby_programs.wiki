@@ -2,8 +2,10 @@
 
 ## Method
 * <a href="http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#printf" target="_blank">printf</a>
-* [[exit |Numeric]]
+* <a href= "http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#exit" target="_blank">exit </a>
+* <a href= "http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#local_variables" target="_blank">local_variables </a>
+* <a href= "http://ruby-doc.org/core-1.9.3/Kernel.html#method-i-sprintf" target="_blank">sprintf</a>
+* <a href= "http://ruby-doc.org/core-2.0.0/String.html#method-i-25" target="_blank>% (not modulus)</a>
 
 ## Class
 * <a href="http://ruby-doc.org/core-2.0.0/Numeric.html" target="_blank">Numeric</a>
-*  
