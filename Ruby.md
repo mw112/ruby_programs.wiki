@@ -11,3 +11,7 @@
 ***
 ## Class
 * <a href="http://ruby-doc.org/core-2.0.0/Numeric.html" target="_blank">Numeric</a>
+
+***
+## Gems
+* <a href="https://github.com/tslocke/rubydoctest/wiki/Example-Usage" Target="_blank">rubydoctest</a>
