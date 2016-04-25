@@ -6,3 +6,4 @@ programmer.
 * [[Vim]]
 * [[Git]]
 * [[Tmux]]
+* [[Ruby]]
