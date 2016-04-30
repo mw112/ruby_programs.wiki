@@ -1,18 +1,19 @@
 
-# Notes from <a href="http://courses.rubylearning.org/catalog" target="_blank">Rubylearning</a> course
+# Notes from [RubyLearning Course](http://courses.rubylearning.org/catalog)
 
-## Method
-* <a href="http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#printf" target="_blank">printf</a>
-* <a href= "http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#exit" target="_blank">exit </a>
-* <a href= "http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#local_variables" target="_blank">local_variables </a>
-* <a href= "http://ruby-doc.org/core-1.9.3/Kernel.html#method-i-sprintf" target="_blank">sprintf</a>
-* <a href= "http://ruby-doc.org/core-2.0.0/String.html#method-i-25" target="_blank">% (not modulus)</a>
-* <a href= "http://ruby-doc.org/core-2.2.3/Kernel.html#method-i-format" target="_blank">format</a>
+## Methods
 
-***
+* [printf](http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#printf)
+* [exit](http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#exit)
+* [local variables](http://ruby-doc.org/docs/ruby-doc-bundle/Manual/man-1.4/function.html#local_variables)
+* [sprintf](http://ruby-doc.org/core-1.9.3/Kernel.html#method-i-sprintf)
+* [% -- Not Modulus](http://ruby-doc.org/core-2.0.0/String.html#method-i-25)
+* [format](http://ruby-doc.org/core-2.2.3/Kernel.html#method-i-format)
+
+- - -
 ## Class
-* <a href="http://ruby-doc.org/core-2.0.0/Numeric.html" target="_blank">Numeric</a>
+* [Numeric](http://ruby-doc.org/core-2.0.0/Numeric.html)
 
-***
+- - -
 ## Gems
-* <a href="https://github.com/tslocke/rubydoctest/wiki/Example-Usage" Target="_blank">rubydoctest</a>
+* [rubydoctest testing tool](https://github.com/tslocke/rubydoctest/wiki/Example-Usage)
